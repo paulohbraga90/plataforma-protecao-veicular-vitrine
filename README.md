@@ -13,7 +13,7 @@
 
 [![Vídeo de apresentação](video/capa.jpg)](video/plataforma-protecao-veicular.mp4)
 
-🎬 **[Baixar o vídeo de apresentação](video/plataforma-protecao-veicular.mp4?raw=true)** (1min21, 28 MB)
+🎬 **[Baixar o vídeo de apresentação](video/plataforma-protecao-veicular.mp4?raw=true)** (1min21, 31 MB)
 
 [O problema](#-o-problema) · [A solução](#-a-solução) · [Telas](#-telas) · [Decisões](#-decisões-do-projeto) · [Tecnologia](#-tecnologia)
 
@@ -95,6 +95,6 @@ Next.js, React, TypeScript, Tailwind CSS e PostgreSQL, com permissões por linha
 
 Projeto de **[Paulo Braga](https://github.com/paulohbraga90)**, desenvolvido com apoio de inteligência artificial (Claude Code).
 
-© 2026 Paulo Braga. Todos os direitos reservados.
+© 2026 Paulo Braga. Todos os direitos reservados. Veja a [licença](LICENSE.md).
 
 </div>
