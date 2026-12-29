@@ -85,7 +85,7 @@ flowchart LR
 
 ## 🧰 Tecnologia
 
-Next.js, React, TypeScript, Tailwind CSS e PostgreSQL, com permissões por linha no banco e 238 testes automáticos. Cotação em PDF gerada pela própria plataforma.
+Next.js, React, TypeScript, Tailwind CSS e PostgreSQL, com permissões por linha no banco e 233 testes automáticos. Cotação em PDF gerada pela própria plataforma.
 
 **Próximos passos:** publicação na nuvem, assinatura eletrônica e aplicativo de vistoria para celular.
 
